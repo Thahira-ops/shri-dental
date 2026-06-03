@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shri Dental Clinic, Veppur | Best Dental Care & Treatment</title>
+    <meta name="description" content="Expert dental treatments in Veppur. Root canal, braces, teeth whitening, implants, and pediatric dentistry. Book your appointment now!">
+    <meta name="keywords" content="dental clinic veppur, dentist veppur, root canal, braces, teeth whitening, dental implants">
+    <meta name="theme-color" content="#0f172a">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        :root {
+            --primary: #0f172a;
+            --primary-mid: #1e293b;
+            --teal: #14b8a6;
+            --teal-dark: #0d9488;
+            --red: #dc2626;
+            --red-dark: #991b1b;
+            --bg-light: #f8fafc;
+            --bg-white: #ffffff;
+            --text-dark: #0f172a;
+            --text-mid: #374151;
+            --text-light: #6b7280;
+            --border: #e2e8f0;
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+            --shadow-md: 0 4px 16px rgba(0,0,0,0.10);
+            --shadow-lg: 0 12px 40px rgba(0,0,0,0.12);
+            --transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text-dark);
+            background: var(--bg-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ========== UTILITY ========== */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        @media (min-width: 768px) { .container { padding: 0 32px; } }
+        @media (min-width: 1024px) { .container { padding: 0 40px; } }
+
+        /* ========== HEADER ========== */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+        }
+
+        .nav-wrapper {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 12px;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+            text-decoration: none;
+        }
+
+        .nav-logo-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .nav-logo h1 {
+            color: white;
+            font-size: 17px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .call-btn {
+            background: linear-gradient(135deg, var(--red), var(--red-dark));
+            color: white;
+            padding: 9px 16px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+
+        .call-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(220,38,38,0.35);
+        }
+
+        .hamburger {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 38px;
+            height: 38px;
+            background: rgba(255,255,255,0.1);
+            border: none;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            gap: 5px;
+            transition: var(--transition);
+            flex-shrink: 0;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: white;
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+        .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        /* Desktop nav links */
+        .nav-links {
+            display: none;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .nav-links a {
+            color: rgba(255,255,255,0.88);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: 6px;
+            transition: var(--transition);
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255,255,255,0.12);
+            color: white;
+        }
+
+        /* Mobile dropdown */
+        .mobile-menu {
+            display: none;
+            background: var(--primary-mid);
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .mobile-menu.open {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            padding: 15px 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            transition: var(--transition);
+        }
+
+        .mobile-menu a:hover {
+            background: rgba(20,184,166,0.15);
+            color: var(--teal);
+            padding-left: 28px;
+        }
+
+        .mobile-menu a i {
+            width: 18px;
+            color: var(--teal);
+            font-size: 14px;
+        }
+
+        @media (min-width: 769px) {
+            .hamburger { display: none; }
+            .nav-links { display: flex; }
+            .mobile-menu { display: none !important; }
+            .nav-wrapper { padding: 16px 32px; }
+            .nav-logo h1 { font-size: 19px; }
+            .call-btn { padding: 10px 20px; font-size: 14px; }
+        }
+
+        /* ========== HERO ========== */
+        .hero {
+            position: relative;
+            min-height: 480px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary) 0%, #1e3a8a 60%, #0f172a 100%);
+            padding: 60px 16px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 15% 50%, rgba(20,184,166,0.15) 0%, transparent 55%),
+                radial-gradient(circle at 85% 20%, rgba(59,130,246,0.12) 0%, transparent 55%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(20,184,166,0.2);
+            border: 1px solid rgba(20,184,166,0.4);
+            color: #5eead4;
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: 0.3px;
+        }
+
+        .hero h2 {
+            font-size: clamp(28px, 7vw, 52px);
+            font-weight: 800;
+            color: white;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .hero h2 span {
+            color: var(--teal);
+        }
+
+        .hero p {
+            font-size: clamp(15px, 3vw, 18px);
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 32px;
+            max-width: 520px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            color: white;
+            padding: 15px 36px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 8px 24px rgba(20,184,166,0.35);
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 14px 32px rgba(20,184,166,0.45);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat strong {
+            display: block;
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--teal);
+        }
+
+        .hero-stat span {
+            font-size: 12px;
+            color: rgba(255,255,255,0.65);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        @media (min-width: 768px) {
+            .hero { min-height: 560px; padding: 80px 32px; }
+        }
+
+        /* ========== SECTIONS ========== */
+        .section {
+            padding: 64px 0;
+        }
+
+        .section-alt {
+            background: var(--bg-light);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(20,184,166,0.1);
+            color: var(--teal-dark);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            padding: 5px 14px;
+            border-radius: 50px;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-size: clamp(24px, 5vw, 40px);
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1.25;
+        }
+
+        .section-subtitle {
+            font-size: 16px;
+            color: var(--text-light);
+            margin-top: 10px;
+            max-width: 520px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (min-width: 768px) { .section { padding: 88px 0; } }
+
+        /* ========== SERVICES GRID ========== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        @media (min-width: 540px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 900px) { .services-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+
+        .service-card {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: 28px 24px;
+            border: 1px solid var(--border);
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--teal);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            margin-bottom: 18px;
+        }
+
+        .service-card h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+        }
+
+        /* ========== REVIEWS ========== */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        @media (min-width: 768px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; } }
+
+        .trust-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            color: white;
+            padding: 13px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 4px 16px rgba(20,184,166,0.3);
+            margin-bottom: 48px;
+        }
+
+        .review-card {
+            background: white;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .review-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .review-body {
+            padding: 20px;
+        }
+
+        .stars {
+            display: flex;
+            gap: 3px;
+            margin-bottom: 12px;
+        }
+
+        .stars i {
+            color: #f59e0b;
+            font-size: 14px;
+        }
+
+        .review-text {
+            font-size: 14px;
+            color: var(--text-mid);
+            line-height: 1.7;
+            font-style: italic;
+            margin-bottom: 14px;
+        }
+
+        .review-author {
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--primary);
+        }
+
+        .review-treatment {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--teal-dark);
+            font-size: 12px;
+            font-weight: 600;
+            margin-top: 6px;
+            background: rgba(20,184,166,0.08);
+            padding: 4px 10px;
+            border-radius: 50px;
+        }
+
+        /* ========== APPOINTMENT FORM ========== */
+        .appointment-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-mid) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .appointment-section::before {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(20,184,166,0.12) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .form-box {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 32px 24px;
+            max-width: 580px;
+            margin: 0 auto;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            z-index: 2;
+        }
+
+        .form-box h2 {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 28px;
+            text-align: center;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        @media (min-width: 480px) { .form-row { grid-template-columns: 1fr 1fr; } }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .form-group.full { grid-column: 1 / -1; }
+
+        .form-group label {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 0.2px;
+        }
+
+        .form-group label span { color: var(--red); }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-sm);
+            font-size: 15px;
+            font-family: inherit;
+            color: var(--text-dark);
+            background: white;
+            transition: var(--transition);
+            -webkit-appearance: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--teal);
+            box-shadow: 0 0 0 3px rgba(20,184,166,0.12);
+        }
+
+        .form-group select {
+            cursor: pointer;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%230f172a' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 14px center;
+            padding-right: 36px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            padding: 15px;
+            border-radius: var(--radius-sm);
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 8px;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(37,211,102,0.3);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 28px rgba(37,211,102,0.4);
+        }
+
+        @media (min-width: 768px) {
+            .form-box { padding: 48px 44px; }
+            .form-box h2 { font-size: 32px; }
+        }
+
+        /* ========== CONTACT ========== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 60px;
+                align-items: start;
+            }
+        }
+
+        .contact-info h2 {
+            font-size: clamp(22px, 4vw, 32px);
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 32px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 28px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .contact-text h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .contact-text p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .contact-text a {
+            color: var(--teal-dark);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .map-wrapper {
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            height: 340px;
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        @media (min-width: 768px) { .map-wrapper { height: 420px; } }
+
+        /* ========== FOOTER ========== */
+        footer {
+            background: linear-gradient(135deg, var(--primary), var(--primary-mid));
+            color: white;
+            padding: 56px 0 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 36px;
+            margin-bottom: 40px;
+        }
+
+        @media (min-width: 540px) { .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; } }
+        @media (min-width: 1024px) { .footer-grid { grid-template-columns: repeat(4, 1fr); gap: 48px; } }
+
+        .footer-col h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--teal);
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-col p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.7);
+            line-height: 1.7;
+        }
+
+        .footer-col a {
+            display: block;
+            color: rgba(255,255,255,0.75);
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 10px;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover { color: var(--teal); padding-left: 4px; }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+            margin-top: 4px;
+        }
+
+        .footer-social a {
+            display: flex !important;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            background: rgba(255,255,255,0.08);
+            border-radius: 8px;
+            color: white !important;
+            font-size: 16px;
+            margin-bottom: 0 !important;
+            transition: var(--transition);
+        }
+
+        .footer-social a:hover {
+            background: var(--teal);
+            transform: translateY(-2px);
+            padding-left: 0 !important;
+        }
+
+        .footer-divider {
+            border: none;
+            border-top: 1px solid rgba(20,184,166,0.2);
+            margin-bottom: 20px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255,255,255,0.55);
+        }
+
+        /* ========== WHATSAPP FLOAT ========== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 20px;
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 26px;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+            z-index: 998;
+            transition: var(--transition);
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.12) translateY(-3px);
+            box-shadow: 0 8px 28px rgba(37,211,102,0.55);
+        }
+
+        @media (min-width: 768px) {
+            .whatsapp-float { width: 62px; height: 62px; font-size: 28px; bottom: 30px; right: 28px; }
+        }
+
+        /* ========== TOAST MESSAGES ========== */
+        .toast {
+            position: fixed;
+            bottom: 90px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: white;
+            padding: 14px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+            animation: slideUp 0.3s ease;
+        }
+
+        .toast.success { background: linear-gradient(135deg, var(--teal), var(--teal-dark)); }
+        .toast.error   { background: linear-gradient(135deg, var(--red), var(--red-dark)); }
+
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateX(-50%) translateY(16px); }
+            to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="nav-wrapper">
+            <a href="#home" class="nav-logo">
+                <div class="nav-logo-icon"><i class="fas fa-tooth"></i></div>
+                <h1>Shri Dental Clinic</h1>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#reviews">Why Us</a>
+                <a href="#appointment">Book Now</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+916385753180" class="call-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="menu-link"><i class="fas fa-house"></i> Home</a>
+            <a href="#services" class="menu-link"><i class="fas fa-tooth"></i> Services</a>
+            <a href="#reviews" class="menu-link"><i class="fas fa-star"></i> Why Choose Us</a>
+            <a href="#appointment" class="menu-link"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+            <a href="#contact" class="menu-link"><i class="fas fa-location-dot"></i> Contact</a>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-halved"></i>
+                Trusted Dental Care in Veppur
+            </div>
+            <h2>Your Smile Is <span>Our Priority</span></h2>
+            <p>Expert dental treatments with advanced technology and a gentle, caring touch. Serving Veppur & Cuddalore district.</p>
+            <button class="hero-cta" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+                <i class="fas fa-calendar-check"></i>
+                Book an Appointment
+            </button>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <strong>100+</strong>
+                    <span>Happy Patients</span>
+                </div>
+                <div class="hero-stat">
+                    <strong>5★</strong>
+                    <span>Google Rating</span>
+                </div>
+                <div class="hero-stat">
+                    <strong>24/7</strong>
+                    <span>Emergency Care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section id="services" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive dental care for the whole family, with the latest technology and compassionate touch.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tooth"></i></div>
+                    <h3>Root Canal Treatment</h3>
+                    <p>Advanced endodontic care to save your natural tooth and eliminate pain with the latest technology.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-teeth"></i></div>
+                    <h3>Braces & Orthodontics</h3>
+                    <p>Transform your smile with modern orthodontic solutions — traditional braces or invisible aligners.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-star"></i></div>
+                    <h3>Teeth Whitening & Cleaning</h3>
+                    <p>Professional cleaning and advanced whitening treatments. Results you can see in one visit.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Dental Implants & Crowns</h3>
+                    <p>Restore your smile with permanent implants and custom crowns. Long-lasting, natural-looking results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-child"></i></div>
+                    <h3>Pediatric (Kids) Dentistry</h3>
+                    <p>Gentle and caring dental treatment for children. We make dental visits fun and comfortable.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>General Checkup & Prevention</h3>
+                    <p>Regular checkups and preventive care to maintain oral health. Early detection saves time and money.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Patient Stories</span>
+                <h2 class="section-title">Why Choose Shri Dental Clinic?</h2>
+                <div style="margin-top:20px;">
+                    <div class="trust-badge">
+                        <i class="fas fa-star"></i>
+                        Trusted by 100+ Patients with 5-Star Google Reviews in Veppur
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-54zd95iDXjzZjSWqD6eNcaSCi3fNOG.png" alt="Dental Implants Before and After" class="review-img">
+                    <div class="review-body">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"I was very anxious about dental implants. Dr. Shri and the team made me feel completely comfortable. The procedure was painless and the transformation is incredible!"</p>
+                        <p class="review-author">Rajesh Kumar</p>
+                        <span class="review-treatment"><i class="fas fa-check-circle"></i> Dental Implants & Crowns</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-BDRzgQOG7fboAHtmhFuagN9kaIFUG9.png" alt="Pediatric Dentistry Before and After" class="review-img">
+                    <div class="review-body">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"My son was scared to visit the dentist, but the pediatric team at Shri Dental made him feel safe and comfortable. He now looks forward to his checkups!"</p>
+                        <p class="review-author">Priya Singh</p>
+                        <span class="review-treatment"><i class="fas fa-check-circle"></i> Pediatric Dentistry</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-bWSuiJn8clrHBKLHTxiM1k05Nv1ifx.png" alt="Teeth Restoration Before and After" class="review-img">
+                    <div class="review-body">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"I had damaged teeth that made me self-conscious. The restoration work here was exceptional! My smile is completely restored and I feel confident again."</p>
+                        <p class="review-author">Anjali Sharma</p>
+                        <span class="review-treatment"><i class="fas fa-check-circle"></i> Teeth Restoration & Crowns</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== APPOINTMENT ===== -->
+    <section id="appointment" class="section appointment-section">
+        <div class="container">
+            <div class="form-box">
+                <h2>📅 Book Your Appointment</h2>
+                <form id="appointmentForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name <span>*</span></label>
+                            <input type="text" id="fullName" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number <span>*</span></label>
+                            <input type="tel" id="phone" placeholder="10-digit number" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Date <span>*</span></label>
+                            <input type="date" id="appointmentDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Time <span>*</span></label>
+                            <input type="time" id="appointmentTime" required>
+                        </div>
+                        <div class="form-group full">
+                            <label>Treatment <span>*</span></label>
+                            <select id="treatment" required>
+                                <option value="">Choose a treatment...</option>
+                                <option>Root Canal Treatment</option>
+                                <option>Braces & Orthodontics</option>
+                                <option>Teeth Whitening & Cleaning</option>
+                                <option>Dental Implants & Crowns</option>
+                                <option>Pediatric (Kids) Dentistry</option>
+                                <option>General Checkup & Prevention</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp" style="font-size:20px;"></i>
+                        Book via WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                        <div class="contact-text">
+                            <h3>Clinic Location</h3>
+                            <p>No 24, Near Friday Market Route<br>Dinesh Complex, Veppur<br>Cuddalore - 606304, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-flip"></i></div>
+                        <div class="contact-text">
+                            <h3>Emergency Line</h3>
+                            <p><a href="tel:+919025913735">+91 90259 13735</a><br>Available 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-text">
+                            <h3>Working Hours</h3>
+                            <p><strong>Mon – Sat:</strong> 9:00 AM – 8:00 PM<br><strong>Sunday:</strong> Closed &nbsp;|&nbsp; <strong>Emergency:</strong> 24/7</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3914.689476443149!2d79.12608!3d11.538643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a536a1a1a1a1a1a%3A0x123456789!2sShri%20Dental%20Clinic%2C%20Veppur!5e0!3m2!1sen!2sin!4v1717330000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Shri Dental Clinic</h4>
+                    <p>Dedicated to providing exceptional dental care with advanced technology and a patient-first approach. Your smile is our priority.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#reviews">Testimonials</a>
+                    <a href="#appointment">Book Appointment</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <a href="#services">Root Canal Treatment</a>
+                    <a href="#services">Braces & Orthodontics</a>
+                    <a href="#services">Teeth Whitening</a>
+                    <a href="#services">Dental Implants</a>
+                    <a href="#services">Kids Dentistry</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/916385753180" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="tel:+916385753180" aria-label="Call"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <p class="footer-bottom">&copy; 2024 Shri Dental Clinic, Veppur. All rights reserved. Designed with Invite Studio<span style="color:#ef4444;">❤</span> for your smile.</p>
+        </div>
+    </footer>
+
+    <!-- ===== WHATSAPP FLOAT ===== -->
+    <a href="https://wa.me/916385753180" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // Hamburger menu
+        const hamburger = document.getElementById('hamburger');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        hamburger.addEventListener('click', function () {
+            this.classList.toggle('open');
+            mobileMenu.classList.toggle('open');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.menu-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('open');
+                mobileMenu.classList.remove('open');
+            });
+        });
+
+        // Close on outside click
+        document.addEventListener('click', function (e) {
+            if (!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+                hamburger.classList.remove('open');
+                mobileMenu.classList.remove('open');
+            }
+        });
+
+        // Set min date to today
+        const dateInput = document.getElementById('appointmentDate');
+        dateInput.min = new Date().toISOString().split('T')[0];
+
+        // Phone number - digits only, max 10
+        document.getElementById('phone').addEventListener('input', function () {
+            this.value = this.value.replace(/\D/g, '').slice(0, 10);
+        });
+
+        // Toast helper
+        function showToast(msg, type = 'success') {
+            const t = document.createElement('div');
+            t.className = `toast ${type}`;
+            const icon = type === 'success' ? 'fa-check-circle' : 'fa-exclamation-circle';
+            t.innerHTML = `<i class="fas ${icon}"></i> ${msg}`;
+            document.body.appendChild(t);
+            setTimeout(() => t.remove(), 3200);
+        }
+
+        // Form submit
+        document.getElementById('appointmentForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name    = document.getElementById('fullName').value.trim();
+            const phone   = document.getElementById('phone').value.trim();
+            const date    = document.getElementById('appointmentDate').value;
+            const time    = document.getElementById('appointmentTime').value;
+            const treat   = document.getElementById('treatment').value;
+
+            if (!name || !phone || !date || !time || !treat) {
+                showToast('Please fill in all fields', 'error');
+                return;
+            }
+            if (phone.length !== 10) {
+                showToast('Enter a valid 10-digit phone number', 'error');
+                return;
+            }
+
+            const fDate = new Date(date).toLocaleDateString('en-IN', { weekday:'long', year:'numeric', month:'long', day:'numeric' });
+            const [h, m] = time.split(':');
+            const tObj = new Date(); tObj.setHours(+h, +m);
+            const fTime = tObj.toLocaleTimeString('en-IN', { hour:'2-digit', minute:'2-digit', hour12:true });
+
+            const msg = `Hello Shri Dental Clinic, I would like to book an appointment.%0AName: ${name}%0APhone: ${phone}%0ADate: ${fDate}%0ATime: ${fTime}%0ATreatment: ${treat}%0A%0APlease confirm at your earliest convenience. Thank you!`;
+
+            showToast('Redirecting to WhatsApp…');
+            setTimeout(() => {
+                window.open(`https://wa.me/916385753180?text=${msg}`, '_blank');
+                this.reset();
+            }, 600);
+        });
+
+        // Emergency call log
+        document.querySelector('.call-btn').addEventListener('click', function () {
+            console.log('Emergency call: +91 6385 753180');
+        });
+    </script>
+</body>
+</html>
